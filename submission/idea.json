@@ -1,0 +1,12 @@
+{
+  "target_cluster": "dedupe:edge_order",
+  "hypothesis": "The three dedupe dev failures (dev-dedupe-0ca8583033, dev-dedupe-8b4a15e2ea, dev-dedupe-d3da4beb4a) return sorted(set(items)): they pass the visible test but lose encounter order, and reverse is applied to a sorted list. The v0 prompt has no instruction about order-preserving deduplication.",
+  "lesson": "When deduplicating, keep the first occurrence of each item in encounter order and never sort the items. If reverse is requested, reverse that ordered result only after deduplication, and drop the ignored sentinel.",
+  "evidence_task_ids": [
+    "dev-dedupe-0ca8583033",
+    "dev-dedupe-8b4a15e2ea",
+    "dev-dedupe-d3da4beb4a"
+  ],
+  "predicted_delta_pp": 10,
+  "predicted_token_change_pct": 12
+}
